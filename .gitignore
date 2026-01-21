@@ -1,0 +1,7 @@
+/node_modules/
+/profiles/
+/sessions/
+/tmp/
+/dist/
+
+app.log
