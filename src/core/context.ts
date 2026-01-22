@@ -5,7 +5,8 @@ export class Context {
     constructor(
         public panelUrl: string,
         public apiKey: string,
-        public logger: Logger
+        public logger: Logger,
+        public config: Record<string, any>
     ) { }
 
     private headers() {
@@ -24,5 +25,9 @@ export class Context {
         this.logger.debug(`RESPONSE ${res.status} ${JSON.stringify(res.data)}`);
 
         return res.data;
+    }
+
+    async getConfig() {
+        return this.config;
     }
 }
